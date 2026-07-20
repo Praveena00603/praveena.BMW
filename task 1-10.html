@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>DOM Tasks</title>
+
+    <style>
+        #productBox{
+            width:250px;
+            padding:15px;
+            background-color:rgb(149, 214, 35);
+            margin-top:10px;
+        }
+
+        #profile{
+            width:250px;
+            border:1px solid black;
+            padding:10px;
+            margin-top:10px;
+        }
+    </style>
+
+</head>
+<body>
+
+<h1 id="heading">Welcome</h1>
+
+<p id="paragraph">Best Herbal Products for Healthy Hair.</p>
+
+<button id="button" onclick="changeButton()">Buy Now</button>
+
+<br><br>
+
+<button onclick="changeHeadingColor()">Change Heading Color</button>
+
+<br><br>
+
+<div id="productBox">
+    Herbal Hair Oil
+</div>
+
+<br>
+
+<button onclick="changeBoxColor()">Change Product Box Color</button>
+
+<br><br>
+
+<input type="text" id="username" placeholder="Enter Your Name">
+<button onclick="showUser()">Show Username</button>
+
+<p id="user"></p>
+
+<button onclick="welcomeMessage()">Welcome Message</button>
+
+<p id="welcome"></p>
+
+<button onclick="showOffer()">Show Offer</button>
+
+<div id="offer"></div>
+
+<br>
+
+<button onclick="changePageColor()">Change Page Color</button>
+
+<h2>Profile Card</h2>
+
+<div id="profile">
+    Name : ---- <br>
+    Age : ---- <br>
+    City : ----
+</div>
+
+<br>
+
+<button onclick="showProfile()">Update Profile</button>
+
+<script>
+
+// Task 1
+document.getElementById("heading").innerHTML = "Pravee's Herbal Products";
+
+// Task 2
+document.getElementById("paragraph").innerHTML = "100% Natural Hair Care Products";
+
+// Task 3
+function changeButton(){
+    document.getElementById("button").innerHTML = "Order Placed";
+}
+
+// Task 4
+function changeHeadingColor(){
+    document.getElementById("heading").style.color = "green";
+}
+
+// Task 5
+function changeBoxColor(){
+    document.getElementById("productBox").style.backgroundColor = "lightgreen";
+}
+
+// Task 6
+function showUser(){
+    let name = document.getElementById("username").value;
+    document.getElementById("user").innerHTML = "Welcome " + name;
+}
+
+// Task 7
+function welcomeMessage(){
+    document.getElementById("welcome").innerHTML = "Thanks for Visiting Our Store!";
+}
+
+// Task 8
+function showOffer(){
+    document.getElementById("offer").innerHTML =
+    "<h3>Today's Offer</h3><p>20% Discount on Hair Oil</p>";
+}
+
+// Task 9
+function changePageColor(){
+    document.body.style.backgroundColor = "lightyellow";
+}
+
+// Task 10
+function showProfile(){
+    document.getElementById("profile").innerHTML =
+    "Name : Praveena <br> Age : 23 <br> City : pondicherry";
+}
+
+</script>
+
+</body>
+</html>

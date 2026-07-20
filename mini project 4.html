@@ -1,0 +1,35 @@
+ <!DOCTYPE html>
+<html>
+<head>
+    <title>Product Info Display</title>
+</head>
+<style>
+    body{
+        background-color: rgb(194, 247, 141);
+    }
+</style>
+<body>
+
+<h2><b>Product Information</b></h2>
+
+
+<button onclick="showProduct()">Show Product Details</button>
+
+<div id="product"></div>
+
+<script>
+
+function showProduct() {
+
+    document.getElementById("product").innerHTML =
+    "<h3>Herbal Hair Oil</h3>" +
+    "<p>Price: ₹250</p>" +
+    "<p>Brand: Praveena's Herbal Products</p>" +
+    "<p>Quantity: 200 ml</p>";
+
+}
+
+</script>
+
+</body>
+</html>

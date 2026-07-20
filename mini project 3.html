@@ -1,0 +1,29 @@
+ <!DOCTYPE html>
+<html>
+<head>
+    <title>Message Display App</title>
+</head>
+<body>
+
+<h2>Message Display App</h2>
+
+<input type="text" id="message" placeholder="Enter your message">
+
+<button onclick="showMessage()">Show Message</button>
+
+<p id="result"></p>
+
+<script>
+
+function showMessage() {
+
+    let msg = document.getElementById("message").value;
+
+    document.getElementById("result").innerHTML = msg;
+
+}
+
+</script>
+
+</body>
+</html>
